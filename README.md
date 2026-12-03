@@ -19,6 +19,7 @@ keep going. The decision stays with the person.
 - the directions that were filtered, and the test each failed
 - a causal mechanism, and how it would be verified
 - a recommendation with its cost, what changes if an assumption breaks, and the criteria that belong to the user
+- the pattern it reused, or the new one it recorded
 
 ## The seven stages
 
@@ -137,10 +138,13 @@ expertmind/
 ├── frameworks/
 │   ├── domains.md                  # seven lenses, evidence standards, micro-cases
 │   ├── design-journey.md           # seven stages, with failure signals
-│   ├── decision-rules.md           # tests, assumptions, rubric
+│   ├── decision-rules.md           # tests, assumptions, reuse check
 │   └── visual-thinking.md          # diagram formats and conventions
 ├── templates/
 │   └── design-journey-template.md  # working sheet
+├── knowledge/
+│   ├── README.md                   # how the ledger works
+│   └── patterns.md                 # reusable mechanisms, with provenance
 ├── examples/
 │   ├── robotics-gripper.md
 │   ├── louvre-pyramid.md
@@ -152,16 +156,17 @@ expertmind/
 `SKILL.md` is deliberately short. Detail lives in `frameworks/` and is read when it is
 needed, which keeps the skill cheap to load.
 
-## How a construction is scored
+## Knowledge that accumulates
 
-Five criteria, two points each, out of ten. The rubric, with a worked scoring example, is
-in [frameworks/decision-rules.md](frameworks/decision-rules.md).
+One answer teaches nothing if the next, similar question is solved from scratch. Every finished
+construction writes one entry to [knowledge/patterns.md](knowledge/patterns.md): the shape of the
+problem, the constraint that binds it, the mechanism, the price, and where the mechanism stops
+holding - with the case it came from and the evidence it worked there.
 
-1. Observation and lens - the lens is named, and an observation reframes or measures something real.
-2. Decisive constraint - the binding one, not the convenient one.
-3. Direction selection - a weak path is filtered on a named test.
-4. Construction and verification - a causal mechanism plus the lens's own falsifier.
-5. Decision and modifiability - cost, what changes if the assumption breaks, criteria handed back.
+Before constructing, the skill looks for a matching shape. When one fits, it names the entry,
+says what differs in this case, and carries the mechanism over instead of inventing a new one.
+When nothing fits, it constructs and then records what it learned. That is the only part of the
+framework that makes the second question cheaper than the first.
 
 ## Contributing
 

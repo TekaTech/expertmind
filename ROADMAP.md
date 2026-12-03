@@ -1,6 +1,6 @@
 # Roadmap
 
-Scope is a feature. Items move only when they raise the score of a real construction.
+Scope is a feature. Items move only when they make a later construction cheaper or more honest.
 
 ## v0.9 beta - shipped 2026-12-03
 
@@ -9,15 +9,15 @@ Scope is a feature. Items move only when they raise the score of a real construc
 - [x] The six-question test every construction must pass
 - [x] Visual-thinking formats and conventions
 - [x] Budgets, anti-patterns, pre-send self-check
-- [x] Five-criterion, 10-point rubric with a worked example
+- [x] Pattern ledger, seeded from the three worked examples
 - [x] Three worked examples: gripper, Louvre, SpaceX
 - [x] Validator and CI
 
 ## v1.0 - examples across the disciplines
 
-Acceptance for each example: scores 8 or above on the rubric, declares its lens, applies
-that lens's evidence standard, filters at least one direction on a named test, and answers
-the modifiability question.
+Acceptance for each example: declares its lens, applies that lens's evidence standard,
+filters at least one direction on a named test, answers the modifiability question, and leaves
+a ledger entry behind.
 
 - [ ] **Apollo mission architecture** - engineering: mode selection under mass and
       redundancy constraints
@@ -49,9 +49,9 @@ from files rather than assumed. Design note in [docs/PROGRAM.md](docs/PROGRAM.md
 
 - [ ] Twelve-prompt set: four that should trigger, four that should not, four that are
       multi-discipline
-- [ ] Expected-score table per prompt, per lens
-- [ ] `scripts/score.py`: rubric scoring against model output, run in CI on a pinned
-      sample
+- [ ] Reuse trial: the same shape submitted twice, months apart, expecting the mechanism to
+      be carried over rather than re-invented
+- [ ] Ledger growth: entries per case, and how many entries are cited in a later answer
 - [ ] Published results in `docs/`, including failures
 
 ## v1.3 - portability

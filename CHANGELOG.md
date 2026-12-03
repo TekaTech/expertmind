@@ -9,6 +9,8 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- `knowledge/`: the pattern ledger - `README.md` for the entry format and rules,
+  `patterns.md` for the mechanisms themselves, seeded from the three worked cases.
 - `docs/PROGRAM.md`: design note for the long-horizon layer - multiple task lines,
   decision register, assumption ledger, review cadence, decay rules.
 
@@ -19,14 +21,16 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   kept.
 - Examples reframed as demonstrations of how a question is handled, not showcases of
   famous solutions. README, roadmap and contributor guidance now describe them that way.
+- The 10-point rubric and its worked scoring example are gone. A number said nothing about
+  whether the reasoning would transfer, which is the question that matters; the reuse check
+  replaced it, and measuring moved to whether a pattern is carried over.
 
 ### Planned
 - Remaining example files: Apollo mission architecture, Dyson cyclonic vacuum, Apple
   product simplification, Toyota Production System, Amazon fulfillment architecture,
   network flow optimization.
-- Evaluation set of twelve prompts with expected rubric scores, including four that
-  should not trigger the skill.
-- Published scoring results in `docs/`.
+- Evaluation set of twelve prompts, including four that should not trigger the skill.
+- Published results in `docs/`, including the cases the framework handled badly.
 
 ## [0.9.0] - 2026-12-03
 

@@ -5,7 +5,7 @@ counts as a good answer *before* any answer is attempted. It is the difference b
 "here are some considerations" and "here is what this field would accept as evidence."
 
 Use this file to pick the lens. Stages are in
-[design-journey.md](design-journey.md); scoring is in
+[design-journey.md](design-journey.md); the tests are in
 [decision-rules.md](decision-rules.md).
 
 ## 1. Mathematics - proof, abstraction, verification

@@ -3,8 +3,9 @@
 Reference document for `SKILL.md`. These rules make a journey defensible rather than
 merely well written.
 
-A journey is judged twice: once against the evidence standard of the discipline it
-named, and once against the rubric at the end of this file.
+A journey is tested twice: against the evidence standard of the discipline it named, and
+against the reuse check at the end of this file - could this reasoning be applied again, to a
+similar question, without being rebuilt from nothing?
 
 ## 1. Evidence standards
 
@@ -110,50 +111,25 @@ Resolve in this order:
 3. **Do not average.** A midpoint between "unaffordable" and "buildable" is a number
    nobody can defend.
 
-## 8. Quality rubric
+## 8. Reuse check
 
-Score each criterion 0, 1, or 2. Total out of 10.
+No score. Four questions, answered from the journey's own text:
 
-| # | Criterion | 0 | 1 | 2 |
-|---|---|---|---|---|
-| 1 | Observation and lens | No lens; question restated | Lens named; observations true but unsurprising | Lens named, and an observation reframes the problem or measures something real |
-| 2 | Decisive constraint | Absent or generic | Named, weakly supported | Named, ranked against alternatives, and it is the binding one |
-| 3 | Direction selection | Nothing filtered | Filtered on preference | Filtered on an identified test, reason stated |
-| 4 | Construction and verification | Component list, no test | Mechanism described, unverified | Causal chain, plus the lens's own check that could falsify it |
-| 5 | Decision and modifiability | Verdict, no cost | Cost stated, no criteria | Cost, modifiability and criteria stated; decision returned to the user |
+1. **Is the shape named?** One line that would let someone recognise the same problem in
+   another industry - "unit capability capped by a hard limit, demand growing past it" - not a
+   restatement of the question.
+2. **Does an existing entry fit?** If [the ledger](../knowledge/patterns.md) holds the shape,
+   the mechanism is carried over and the difference is stated aloud. Re-deriving it quietly,
+   as if it were new, is the failure.
+3. **Is a new one recorded?** Mechanism, price and breaking condition written as an entry, with
+   the case as provenance. An entry without evidence is an opinion with a table around it.
+4. **Could a colleague follow the route?** Given the same constraints, the same filtering -
+   not necessarily the same recommendation.
 
-**Interpretation.**
-- 9-10: an answer a competent practitioner can follow, argue with, and defend.
-- 7-8: usable; usually one weak stage.
-- 5-6: a competent summary; the user learns the considerations, not the construction.
-- 0-4: an answer, not a journey.
+A journey that answers all four is reusable. One that answers only the first is a good answer
+to this question and nothing more.
 
-**Weighting note.** Criterion 1 and 4 carry most of the framework's value. A journey with
-good observations and no construction is a briefing; good construction with no observation
-is a guess with detail.
-
-## 9. Worked scoring example
-
-Claim under review:
-
-> "Use read replicas to scale the checkout service. Reads are 90% of traffic, so replicas
-> will take the load off the primary."
-
-| # | Score | Reason |
-|---|---|---|
-| 1 | 0 | No lens named; "scaling" is a topic, not a discipline |
-| 2 | 1 | Read share named, but the binding constraint is write serialization; never identified |
-| 3 | 0 | Nothing filtered - replicas are asserted |
-| 4 | 0 | No mechanism, no verification; "takes the load off" is not causal |
-| 5 | 0 | No cost, no modifiability: replica lag, failover complexity, three more things to operate |
-| **Total** | **1/10** | An answer, not a journey |
-
-The corrected version names programming and engineering as the lenses, observes that
-writes queue behind one primary, filters read replicas because they do not touch the
-queue, constructs where writes can batch or partition, states the cost it accepts -
-bounded staleness or a partitioned key space - and says what would overturn it.
-
-## 10. When to abandon the journey
+## 9. When to abandon the journey
 
 Stop and answer directly when any of these holds:
 

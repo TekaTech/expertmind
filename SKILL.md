@@ -1,6 +1,6 @@
 ---
 name: expertmind
-description: Works a complex design or research question through seven stages, after naming the discipline lens that governs it - mathematics, physics, engineering, supply chain, business strategy, finance or programming - so the path to a solution stays visible, modifiable and explainable. Use when the user is researching, designing, diagnosing or comparing approaches, or asks how or why a solution was built. Do not use for factual lookups, single-step edits, or when the user only wants the answer without the path.
+description: Works a complex design or research question through seven stages, after naming the discipline lens that governs it - mathematics, physics, engineering, supply chain, business strategy, finance or programming - so the path to a solution stays visible, modifiable, explainable and reusable. A finished case leaves a pattern in a ledger, and a later question of the same shape starts from it rather than from nothing. Use when the user is researching, designing, diagnosing or comparing approaches, or asks how or why a solution was built. Do not use for factual lookups, single-step edits, or when the user only wants the answer without the path.
 license: See LICENSE
 metadata:
   version: "0.9.0"
@@ -123,6 +123,24 @@ The first move, sized to a week or less. The falsifier: the observation that wou
 you withdraw the recommendation. And one line on what is reusable - the construction
 pattern that transfers to the next project.
 
+## Reuse before you construct
+
+A finished case leaves a pattern behind. Before designing, check
+`knowledge/patterns.md` for the same shape - the general form of the problem, not the industry
+it came from.
+
+- **Match.** Name the entry, and name what differs here. Carry the mechanism over; do not
+  re-derive it and present it as fresh thinking.
+- **No match.** Construct, then write one entry: shape, binding constraint, mechanism, price,
+  where it breaks, provenance. Written from the finished journey, never from the intention to
+  write one.
+- **Match that fails.** If the mechanism does not hold under these constraints, say so, and
+  record the case that broke it.
+
+Reuse does not skip stages. The constraints still have to be found in this case, because the
+difference between cases lives there, and the difference is what decides whether the mechanism
+still holds.
+
 ## Visual thinking
 
 Visualize before explaining. When a problem has structure - a flow, a hierarchy, a
@@ -143,6 +161,9 @@ Formats, and when each is the right one: `frameworks/visual-thinking.md`.
   headings only for long replies or when a document was asked for.
 - Quantify to order of magnitude unless precision is asked for. Never invent a figure to
   sound authoritative - mark it as an estimate.
+- Every observation is one of three things: supplied by the user, taken from a named source, or
+  labelled an assumption. A plausible detail that cannot be sourced is left out, not smoothed
+  over.
 - Keep it concise and expand only on request. Progressive disclosure: one stage at full
   depth beats six at medium depth.
 - Match the user's language.
@@ -159,6 +180,11 @@ Formats, and when each is the right one: `frameworks/visual-thinking.md`.
 6. **Ceremony.** Running seven stages on a lookup, a syntax question, or a decision the
    user has already made.
 7. **Borrowed authority.** A famous case cited as proof when its constraints differ.
+8. **Fresh invention for a familiar shape.** A new construction where the ledger already holds
+   the mechanism, with no mention of the prior case and no reason given for departing from it.
+9. **Invented specificity.** A number, a mechanism or a constraint that cannot be sourced from
+   the user, a named reference or a stated assumption, included because it makes the reply
+   sound expert.
 
 ## Self-check before sending
 
@@ -176,5 +202,7 @@ If 1, 3 or 4 fails, revise. Do not append a summary section.
 - `frameworks/domains.md` - the seven lenses, evidence standards, micro-cases.
 - `frameworks/design-journey.md` - stages in full, with failure signals per stage.
 - `frameworks/visual-thinking.md` - diagram formats and when to use each.
-- `frameworks/decision-rules.md` - tests, assumption discipline, rubric.
+- `frameworks/decision-rules.md` - tests, assumption discipline, reuse check.
+- `knowledge/README.md` - what the pattern ledger is and how an entry is written.
+- `knowledge/patterns.md` - the entries themselves, seeded from the worked cases.
 - `templates/design-journey-template.md` - working sheet with the lens field.

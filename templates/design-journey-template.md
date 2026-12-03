@@ -108,15 +108,18 @@ each field to one or two lines; the field that is hardest to fill is where the p
 
 ---
 
-## Audit pass
+## Reuse check
 
-Score against [the rubric](../frameworks/decision-rules.md#8-quality-rubric). Below 7 means the work is still a summary.
+Answer these in the sheet. Full version: [the reuse check](../frameworks/decision-rules.md#8-reuse-check).
 
-| Criterion | Score (0-2) | Note |
-|---|---|---|
-| Observation and lens | | |
-| Decisive constraint | | |
-| Direction selection | | |
-| Construction and verification | | |
-| Decision and modifiability | | |
-| **Total** | **/10** | |
+**Shape, in one line:**
+
+>
+
+**Ledger entry that fits, and what differs here:**
+
+>
+
+**If new - entry written to `knowledge/patterns.md`, and why it is new:**
+
+>

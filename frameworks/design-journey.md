@@ -2,7 +2,7 @@
 
 Reference document for `SKILL.md`. Read this when a reply needs more structure than the
 short protocol in the skill body, or when a journey is being reviewed against the
-rubric.
+reuse check.
 
 The seven stages are fixed. What changes with the discipline is **what counts as an
 observation** and **which stage carries the weight** - set in

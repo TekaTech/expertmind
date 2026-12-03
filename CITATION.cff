@@ -7,7 +7,9 @@ abstract: >-
   decision, outcome - after naming the discipline whose mental model governs it:
   mathematics, physics, engineering, supply chain, business strategy, finance or
   programming. The reasoning behind a solution is kept visible so it can be checked,
-  modified, explained and reused. The user makes the final decision.
+  modified, explained and reused. Each finished case leaves a reusable pattern in a ledger,
+  so a later question of the same shape starts from what was learned rather than from nothing.
+  The user makes the final decision.
 type: software
 authors:
   - family-names: Qiu

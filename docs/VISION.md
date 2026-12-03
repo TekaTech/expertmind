@@ -51,9 +51,10 @@ is admissible, where the work concentrates, and which failure is characteristic.
 
 ## Where this is going
 
-A small, defensible library of cases - at least one per discipline - each scoring well
-against the same rubric, so the rubric becomes checkable rather than aspirational. See
-[ROADMAP.md](../ROADMAP.md).
+A library of cases that each leave something behind: one pattern per mechanism, with the
+constraint it needs, the price it charges, and the condition under which it stops working. The
+measure is not how good a single case reads, but whether the second case of the same shape
+starts from the ledger instead of from nothing. See [ROADMAP.md](../ROADMAP.md).
 
 ## The test of success
 

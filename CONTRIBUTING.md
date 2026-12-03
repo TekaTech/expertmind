@@ -76,8 +76,8 @@ as long as a file is internally consistent.
 - [ ] `CHANGELOG.md` updated under `## [Unreleased]`
 - [ ] Version bumped in `SKILL.md`, `CHANGELOG.md` and `CITATION.cff` together if the
       protocol changed
-- [ ] Rubric score of the touched example is 8 or above, and the score is stated in the pull
-      request
+- [ ] The example adds or extends an entry in `knowledge/patterns.md`, or explains why its
+      mechanism does not transfer
 
 ## License for contributions
 
