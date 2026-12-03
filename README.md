@@ -9,6 +9,7 @@
 ![version](https://img.shields.io/badge/version-0.9_beta-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
+[![validate](https://github.com/TekaTech/expertmind/actions/workflows/validate.yml/badge.svg)](https://github.com/TekaTech/expertmind/actions/workflows/validate.yml)
 
 </div>
 
