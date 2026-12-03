@@ -165,8 +165,8 @@ expertmind/
     └── validate.py                 # frontmatter, version and link checks
 ```
 
-`SKILL.md` is deliberately short. Detail lives in `frameworks/` and is read when it is
-needed, which keeps the skill cheap to load.
+`SKILL.md` is short. Detail lives in `frameworks/` and is read when a reply needs it. The
+skill loads simply and works across research and design projects.
 
 ## Experience that accumulates
 
