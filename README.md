@@ -77,9 +77,9 @@ matter.
 | [Louvre pyramid](examples/louvre-pyramid.md) | Engineering | How does a crowded museum move more visitors through the same building? | Throughput set at the access points, and acceptability as a constraint |
 | [SpaceX engine clustering](examples/spacex-engine-clustering.md) | Engineering, finance at the boundary | How do you scale thrust when the chamber size is capped? | Scaling by count, with integration complexity as the stated price |
 
-All three currently use the engineering lens, which is why they read similarly. The other
-six lenses have no worked example yet; they are the first item on
-[ROADMAP.md](ROADMAP.md).
+These are reference examples, not a catalogue. Each one shows the same seven stages doing
+their work on a question of a different shape - read them to see how the skill behaves, not
+to find your industry in the list.
 
 ## Install
 
