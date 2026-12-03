@@ -37,14 +37,14 @@ safety-critical work - structural, medical, aerospace, electrical, automotive an
 industrial control - where a recommendation from any language model must be verified by a
 qualified professional before it influences a physical system.
 
-## Accuracy of cases
+## Accuracy of examples
 
-The cases in `examples/` are simplified reconstructions written to teach the construction
+The examples in `examples/` are simplified reconstructions written to teach the construction
 approach. They are not records of the original deliberations, they omit constraints and
 failures, and their figures are approximate. Do not cite them as engineering or historical
-sources. The robotics case is a hypothetical worked example, not a product record.
+sources. The robotics example is a hypothetical worked example, not a product record.
 
-## Names and marks in the cases
+## Names and marks in the examples
 
 Louvre, SpaceX, Falcon, Merlin, Toyota, Amazon, Dyson, Apple, NASA and Apollo are names,
 trademarks or registered trademarks of their respective owners. They appear here in an

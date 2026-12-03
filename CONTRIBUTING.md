@@ -9,9 +9,9 @@ work may reuse the content but should not present itself as the same product.
 
 ## What is welcome
 
-- A new **case** in the shape defined below, especially one covering a discipline or domain
-  the showcase does not yet reach.
-- A correction to a case: a constraint that was actually decisive, a direction that is
+- A new **example** in the shape defined below, especially one covering a discipline or domain
+  the library does not yet reach.
+- A correction to an example: a constraint that was actually decisive, a direction that is
   misattributed, a figure that is wrong.
 - A sharper **evidence standard** or a failure signal in `frameworks/`.
 - A discipline whose mental model is missing or misdescribed.
@@ -26,9 +26,9 @@ work may reuse the content but should not present itself as the same product.
 - Prompt fragments without a stage or a lens they belong to.
 - Restating the framework in new words.
 
-## Shape of a case
+## Shape of an example
 
-Every case declares its lens on the first line, then follows seven headings in order:
+Every example declares its lens on the first line, then follows seven headings in order:
 
 ```
 **Lens:** Engineering (requirements · constraints · trade-offs)
@@ -46,19 +46,19 @@ Every case declares its lens on the first line, then follows seven headings in o
    criteria returned to the decision-maker.
 7. `## 7. Outcome` - first move, falsifier, and what transfers.
 
-End every case with a disclaiming line making clear it is a simplified reconstruction, not
+End every example with a disclaiming line making clear it is a simplified reconstruction, not
 a record, and that named organisations are unaffiliated.
 
 ## Sourcing standard
 
 - Prefer public, checkable sources. Link them in the pull request description, not in the
-  case body - the body stays narrative.
+  example body - the body stays narrative.
 - Do not invent figures, dates or quantities. If a number is approximate, write
   "approximately" or give a range.
 - If the historical record is disputed or the reasoning is inferred, say so in the
   disclaimer line and keep the inference explicit ("the likely reason was ...").
 - Claims about a living organisation or person must be factual, neutral and verifiable.
-- A finding must meet the evidence standard of the lens the case declares. Anecdote is
+- A finding must meet the evidence standard of the lens the example declares. Anecdote is
   not a finding in finance, engineering or physics.
 - The project claims no ownership of the disciplines or public knowledge it draws on;
   cite the field, not the framework, for the ideas themselves.
@@ -77,7 +77,7 @@ as long as a file is internally consistent.
 - [ ] `CHANGELOG.md` updated under `## [Unreleased]`
 - [ ] Version bumped in `SKILL.md`, `CHANGELOG.md` and `CITATION.cff` together if the
       protocol changed
-- [ ] Rubric score of the touched case is 8 or above, and the score is stated in the pull
+- [ ] Rubric score of the touched example is 8 or above, and the score is stated in the pull
       request
 
 ## License for contributions

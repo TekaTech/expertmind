@@ -32,7 +32,7 @@ Rather than generating conclusions immediately, ExpertMind helps users understan
 - [Guiding principles](#guiding-principles)
 - [Install](#install)
 - [Usage](#usage)
-- [Showcase cases](#showcase-cases)
+- [Examples](#examples-how-a-question-is-handled)
 - [Repository layout](#repository-layout)
 - [Quality bar](#quality-bar)
 - [Knowledge sharing](#knowledge-sharing)
@@ -187,13 +187,15 @@ Give it a problem with stakes and constraints. The sharper the constraints in yo
 
 Each reply runs the same seven stages and produces a different construction, because the lens changed what counted as an observation.
 
-## Showcase cases
+## Examples: how a question is handled
 
-Reference cases and learning materials for the framework's construction approach.
+An example here is not a showcase of a famous solution. It is a **worked answer to a question** - the seven stages applied to something concrete, so you can see how the framework handles a real prompt: what it notices, what it treats as the constraint, what it refuses to keep, and what it charges for the answer.
 
-| Case | Domain | Status |
+Read one to calibrate your expectations before you run the skill on your own work. The teaching value is in the handling, not in the subject matter.
+
+| Example | Lens | Status |
 |---|---|---|
-| [Fruit-serving robot gripper](examples/robotics-gripper.md) | Robotics design | Available |
+| [Fruit-serving robot gripper](examples/robotics-gripper.md) | Engineering | Available |
 | [Louvre Pyramid](examples/louvre-pyramid.md) | Engineering / architecture | Available |
 | [SpaceX engine clustering](examples/spacex-engine-clustering.md) | Engineering | Available |
 | Apollo mission architecture | Engineering | Planned |
@@ -203,7 +205,7 @@ Reference cases and learning materials for the framework's construction approach
 | Amazon fulfillment architecture | Operations | Planned |
 | Network flow optimization | Operations | Planned |
 
-Three cases ship today. The rest are sequenced in [ROADMAP.md](ROADMAP.md), and the repository does not advertise content it does not ship. A four-line micro-case for each of the seven disciplines is in [frameworks/domains.md](frameworks/domains.md), so every lens is at least demonstrated.
+Three examples ship today. The rest are scheduled in [ROADMAP.md](ROADMAP.md); the repository does not advertise content it does not ship. A four-line micro-case for each of the seven disciplines is in [frameworks/domains.md](frameworks/domains.md), so every lens is at least demonstrated at sketch level.
 
 ## Repository layout
 
@@ -215,7 +217,7 @@ expertmind/
 ├── LICENSE                           # MIT
 ├── NOTICE.md                         # trademark, responsibility, data handling
 ├── CITATION.cff                      # machine-readable citation
-├── CONTRIBUTING.md                   # how to propose a case
+├── CONTRIBUTING.md                   # how to propose an example
 ├── ROADMAP.md                        # what ships next
 ├── SECURITY.md                       # reporting and scope
 ├── .gitattributes                    # LF normalization

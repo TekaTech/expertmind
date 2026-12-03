@@ -7,8 +7,18 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- `docs/PROGRAM.md`: design note for the long-horizon layer - multiple task lines,
+  decision register, assumption ledger, review cadence, decay rules.
+
+### Changed
+
+- Examples reframed as demonstrations of how a question is handled, not showcases of
+  famous solutions. README, roadmap and contributor guidance now describe them that way.
+
 ### Planned
-- Remaining showcase cases: Apollo mission architecture, Dyson cyclonic vacuum, Apple
+- Remaining example files: Apollo mission architecture, Dyson cyclonic vacuum, Apple
   product simplification, Toyota Production System, Amazon fulfillment architecture,
   network flow optimization.
 - Evaluation set of twelve prompts with expected rubric scores, including four that

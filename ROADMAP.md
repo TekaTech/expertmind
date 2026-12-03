@@ -10,12 +10,12 @@ Scope is a feature. Items move only when they raise the score of a real construc
 - [x] Visual-thinking formats and conventions
 - [x] Budgets, anti-patterns, pre-send self-check
 - [x] Five-criterion, 10-point rubric with a worked example
-- [x] Three showcase cases: gripper, Louvre, SpaceX
+- [x] Three worked examples: gripper, Louvre, SpaceX
 - [x] Validator and CI
 
-## v1.0 - the full showcase
+## v1.0 - examples across the disciplines
 
-Acceptance for each case: scores 8 or above on the rubric, declares its lens, applies
+Acceptance for each example: scores 8 or above on the rubric, declares its lens, applies
 that lens's evidence standard, filters at least one direction on a named test, and answers
 the modifiability question.
 
@@ -31,7 +31,21 @@ the modifiability question.
 - [ ] **Network flow optimization** - operations: induced demand as the decisive
       constraint
 
-## v1.1 - evaluation
+## v1.1 - the long-horizon layer
+
+The step from answering one question to supporting a program: several task lines in
+parallel, decisions that outlive the session, assumptions that expire, context read back
+from files rather than assumed. Design note in [docs/PROGRAM.md](docs/PROGRAM.md).
+
+- [ ] Define the artifact set (`program.md`, `lines/`, `decisions.md`, `assumptions.md`)
+- [ ] Write the open / close / review cadence as executable instructions
+- [ ] Attention policy: one line advances per session, the rest are reported
+- [ ] Decay rules so an expired assumption cannot silently drive a decision
+- [ ] Degraded mode for hosts that cannot write files
+- [ ] Acceptance test: a non-participant reconstructs the program from the files in ten
+      minutes
+
+## v1.2 - evaluation
 
 - [ ] Twelve-prompt set: four that should trigger, four that should not, four that are
       multi-discipline
@@ -40,7 +54,7 @@ the modifiability question.
       sample
 - [ ] Published results in `docs/`, including failures
 
-## v1.2 - portability
+## v1.3 - portability
 
 - [ ] Adapter notes for hosts with different skill formats
 - [ ] Compact variant of the engine for small-context models
