@@ -22,19 +22,11 @@ construction traceable.
 
 ## The seven stages
 
-```mermaid
-flowchart TD
-    A["1 · Challenge<br/><small>the problem, and what good means</small>"] --> B["2 · Observation<br/><small>lens + what is true</small>"]
-    B --> C["3 · Constraint Discovery<br/><small>hard, soft, latent, decisive</small>"]
-    C --> D["4 · Direction Selection<br/><small>filter weak paths</small>"]
-    D --> E["5 · Construction<br/><small>mechanism, sequence, verification</small>"]
-    E --> F["6 · Decision<br/><small>recommendation, cost, modifiability</small>"]
-    F --> G["7 · Outcome<br/><small>first move, falsifier, transfer</small>"]
-```
+![The seven stages, grouped into three phases](docs/assets/journey.svg)
 
-Stages 4 and 5 are the part most answers skip and the part that makes a solution explainable
-a year later. Stage 2 carries most of the value: naming the lens, and reframing the question
-when its premise is wrong.
+Three phases, seven stages. Stages 4 and 5 are the part most answers skip and the part that
+makes a solution explainable a year later; stage 2 carries most of the value, because naming
+the lens decides what counts as evidence, and a wrong premise has to be reframed there.
 
 The stage protocol, with budgets and failure signals for each stage, is in
 [frameworks/design-journey.md](frameworks/design-journey.md).
@@ -140,7 +132,8 @@ expertmind/
 ├── .github/workflows/validate.yml
 ├── docs/
 │   ├── VISION.md                   # why the path matters
-│   └── PROGRAM.md                  # design note: long-horizon layer (draft)
+│   ├── PROGRAM.md                  # design note: long-horizon layer (draft)
+│   └── assets/journey.svg          # the diagram above
 ├── frameworks/
 │   ├── domains.md                  # seven lenses, evidence standards, micro-cases
 │   ├── design-journey.md           # seven stages, with failure signals
