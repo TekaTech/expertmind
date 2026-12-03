@@ -1,6 +1,6 @@
 # Roadmap
 
-Scope is a feature. Items move only when they make a later construction cheaper or more honest.
+Scope is a feature. Items move only when they leave a later construction better founded or more honest.
 
 ## v0.9 beta - shipped 2026-12-03
 

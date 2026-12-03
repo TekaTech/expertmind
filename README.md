@@ -166,8 +166,9 @@ with the case it came from and the evidence it worked there.
 
 Before constructing, the skill looks for a matching shape. If one fits, it names the entry, says
 what differs here, and carries the mechanism over rather than inventing a new one. If none fits,
-it constructs and records what it learned. That is what makes the second question cheaper than
-the first - and what turns a series of answers into experience.
+it constructs and records what it learned. That is how a series of answers becomes knowledge
+that deepens with use - each case beginning from what the last one established, rather than from
+nothing.
 
 ## Contributing
 
