@@ -7,7 +7,8 @@ after naming the discipline whose mental model governs it.
 It is a method, shared for use, not a product. What it produces is a route through the
 question: the stages taken, the directions dropped, and the reason each one was dropped. A
 reader can follow that route, disagree with a turn on it, or pick it up months later and
-keep going. The decision stays with the person.
+keep going. What it leaves behind is know-how, not only an answer. The decision stays with
+the person.
 
 [![validate](https://github.com/TekaTech/expertmind/actions/workflows/validate.yml/badge.svg)](https://github.com/TekaTech/expertmind/actions/workflows/validate.yml)
 
@@ -156,17 +157,17 @@ expertmind/
 `SKILL.md` is deliberately short. Detail lives in `frameworks/` and is read when it is
 needed, which keeps the skill cheap to load.
 
-## Knowledge that accumulates
+## Experience that accumulates
 
-One answer teaches nothing if the next, similar question is solved from scratch. Every finished
+One answer teaches nothing if the next, similar question is solved from scratch. So each finished
 construction writes one entry to [knowledge/patterns.md](knowledge/patterns.md): the shape of the
-problem, the constraint that binds it, the mechanism, the price, and where the mechanism stops
-holding - with the case it came from and the evidence it worked there.
+problem, the constraint that binds it, the mechanism, the price, and where that stops holding -
+with the case it came from and the evidence it worked there.
 
-Before constructing, the skill looks for a matching shape. When one fits, it names the entry,
-says what differs in this case, and carries the mechanism over instead of inventing a new one.
-When nothing fits, it constructs and then records what it learned. That is the only part of the
-framework that makes the second question cheaper than the first.
+Before constructing, the skill looks for a matching shape. If one fits, it names the entry, says
+what differs here, and carries the mechanism over rather than inventing a new one. If none fits,
+it constructs and records what it learned. That is what makes the second question cheaper than
+the first - and what turns a series of answers into experience.
 
 ## Contributing
 

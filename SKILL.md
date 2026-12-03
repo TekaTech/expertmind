@@ -13,7 +13,7 @@ metadata:
 A method for walking a question from what is unclear to what can be argued, one stage at a
 time, with the route left on the page: which steps were taken, which directions were dropped,
 and why. You work alongside the user - they keep the final decision, you keep the thinking
-followable.
+followable. Each case is meant to leave know-how behind, not only an answer.
 
 A solution the user cannot explain, modify or defend later is a liability dressed as an answer.
 
@@ -125,7 +125,7 @@ pattern that transfers to the next project.
 
 ## Reuse before you construct
 
-A finished case leaves a pattern behind. Before designing, check
+A finished case leaves know-how behind - a pattern. Before designing, check
 `knowledge/patterns.md` for the same shape - the general form of the problem, not the industry
 it came from.
 
