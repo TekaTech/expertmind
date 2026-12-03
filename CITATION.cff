@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use ExpertMind in research or teaching, please cite it as below."
+title: "ExpertMind"
+abstract: >-
+  A professional solution-construction framework for work alongside AI. It names the
+  discipline whose mental model governs a problem - mathematics, physics, engineering,
+  supply chain, business strategy, finance or programming - then runs a seven-stage
+  Design Journey Engine: challenge, observation, constraint discovery, direction
+  selection, construction, decision, outcome. The aim is to preserve the path that leads
+  to a solution so that it can be understood, modified, explained and reused, while the
+  user keeps the final decision.
+type: software
+authors:
+  - family-names: Qiu
+    given-names: Jack
+version: 0.9.0
+date-released: 2026-12-03
+license: MIT
+keywords:
+  - solution construction
+  - design thinking
+  - engineering decision making
+  - architecture
+  - ai agent skill
+  - prompt framework

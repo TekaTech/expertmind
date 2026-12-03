@@ -1,0 +1,30 @@
+# OS noise
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local and secret material
+.env
+.env.*
+*.log
+
+# Node (tooling only; no runtime dependency exists)
+node_modules/
+
+# Packaged uploads
+*.zip
+!examples/*.zip
