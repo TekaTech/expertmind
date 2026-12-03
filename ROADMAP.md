@@ -4,7 +4,7 @@ Scope is a feature. Items move only when they raise the score of a real construc
 
 ## v0.9 beta - shipped 2026-12-03
 
-- [x] Seven-stage Design Journey Engine
+- [x] Seven-stage journey
 - [x] Seven disciplines with mental models and evidence standards
 - [x] The six-question test every construction must pass
 - [x] Visual-thinking formats and conventions

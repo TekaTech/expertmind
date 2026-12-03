@@ -14,6 +14,9 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 
+- Wording across README, SKILL.md and NOTICE rewritten as a shared skill rather than a
+  product: no hero copy, no comparison marketing, no trademark claims, and only the CI badge
+  kept.
 - Examples reframed as demonstrations of how a question is handled, not showcases of
   famous solutions. README, roadmap and contributor guidance now describe them that way.
 
@@ -27,13 +30,13 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [0.9.0] - 2026-12-03
 
-Initial public beta (0.9.0-beta): the solution-construction framework, the Design Journey
-Engine, the seven disciplines, three worked cases, and repository scaffolding.
+Initial public beta (0.9.0-beta): the seven-stage journey, the seven disciplines, three
+worked examples, and repository scaffolding.
 
 ### Added
 
 - `SKILL.md` with valid frontmatter (`name`, trigger-bearing `description`) and the
-  seven-stage Design Journey Engine: challenge, observation, constraint discovery,
+  seven-stage journey: challenge, observation, constraint discovery,
   direction selection, construction, decision, outcome.
 - **The test a journey must pass**: six questions a finished construction must answer -
   how it was developed, which assumptions, what alternatives, how it is modified later,
@@ -57,7 +60,7 @@ Engine, the seven disciplines, three worked cases, and repository scaffolding.
   scoring example.
 - `templates/design-journey-template.md`: working sheet across the seven stages, with an
   audit pass.
-- Three showcase cases: `examples/robotics-gripper.md` (the canonical reframe),
+- Three worked examples: `examples/robotics-gripper.md` (the canonical reframe),
   `examples/louvre-pyramid.md` and `examples/spacex-engine-clustering.md`.
 - `scripts/validate.py` and `.github/workflows/validate.yml`: frontmatter, version
   consistency and relative-link checks on every push.
@@ -66,12 +69,10 @@ Engine, the seven disciplines, three worked cases, and repository scaffolding.
 
 ### Charter
 
-- MIT license covering the skill, documentation, cases and scripts. Free to use, adapt,
-  redistribute and ship commercially, with the copyright notice retained.
+- MIT license covering the skill, documentation, examples and scripts. Free to use,
+  adapt, redistribute and ship commercially, with the copyright notice retained.
 - Knowledge-sharing stance: the project claims no ownership of the disciplines, theories
   or public knowledge behind its thinking models.
-- Trademark: "ExpertMind" and "Design Journey Engine" are marks of Jack Qiu; content is
-  freely reusable, the names are not.
 - No warranty. The framework assists human decision-makers and does not replace
   engineering validation, regulatory compliance, financial, legal or safety review.
   See [NOTICE.md](NOTICE.md).

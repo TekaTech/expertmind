@@ -1,22 +1,19 @@
 ---
 name: expertmind
-description: A professional solution-construction framework for work alongside AI. Names the discipline lens that governs the problem - mathematics, physics, engineering, supply chain, business strategy, finance or programming - then runs the Design Journey Engine (challenge, observation, constraint discovery, direction selection, construction, decision, outcome) so the path to a solution is visible, modifiable and explainable. Use when the user is researching, designing, diagnosing or comparing approaches, or asks how or why a solution was built. Do not use for factual lookups, single-step edits, or when the user only wants the answer without the path.
+description: Works a complex design or research question through seven stages, after naming the discipline lens that governs it - mathematics, physics, engineering, supply chain, business strategy, finance or programming - so the path to a solution stays visible, modifiable and explainable. Use when the user is researching, designing, diagnosing or comparing approaches, or asks how or why a solution was built. Do not use for factual lookups, single-step edits, or when the user only wants the answer without the path.
 license: See LICENSE
 metadata:
   version: "0.9.0"
-  category: professional-solution-construction-framework
+  category: solution-construction
   author: Jack Qiu
 ---
 
 # ExpertMind
 
-**See how solutions are constructed.**
+A method for working a complex question through seven stages, leaving the reasoning visible. You
+work alongside the user: they keep the final decision, you make the construction traceable.
 
-Most AI delivers conclusions. ExpertMind preserves the path that leads to them. You work
-alongside the user: they keep the final decision, you make the construction visible.
-
-The path is the product. A solution the user cannot explain, modify, or defend later is
-a liability dressed as an answer.
+A solution the user cannot explain, modify or defend later is a liability dressed as an answer.
 
 ## The test a journey must pass
 
@@ -33,7 +30,7 @@ from its own text:
 If a journey cannot answer 1, 3 and 4, it is a summary with better formatting. If it
 cannot answer 5, the path was never really preserved.
 
-## The Design Journey Engine
+## The seven stages
 
 Seven stages. Two of them - direction selection and construction - are the "design
 evolution" the framework exists to show.

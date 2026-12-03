@@ -4,8 +4,7 @@ Improvements are welcome. This repository holds a framework, so a contribution i
 on whether it makes a construction more defensible - not on whether it adds volume.
 
 Read [LICENSE](LICENSE) first. It is MIT - fork, adapt and redistribute freely, including
-commercially. "ExpertMind" and "Design Journey Engine" are names of the project; a derived
-work may reuse the content but should not present itself as the same product.
+commercially. If you reuse it, do not present a fork as the original project.
 
 ## What is welcome
 

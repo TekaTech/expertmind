@@ -1,4 +1,4 @@
-# The Design Journey Engine - full protocol
+# The seven stages - full protocol
 
 Reference document for `SKILL.md`. Read this when a reply needs more structure than the
 short protocol in the skill body, or when a journey is being reviewed against the

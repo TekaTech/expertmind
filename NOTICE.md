@@ -1,17 +1,9 @@
 # Notice
 
-Read together with [LICENSE](LICENSE). ExpertMind is MIT-licensed: free to use, adapt,
+Read together with [LICENSE](LICENSE). This skill is shared under MIT: free to use, adapt,
 fork, redistribute and ship, including in commercial and client work, provided the
 copyright notice is kept. The license covers the entire repository - skill definition,
 documentation, frameworks, templates, cases and scripts.
-
-## Trademarks
-
-"ExpertMind", "ExpertMind™" and "Design Journey Engine" are trademarks of Jack Qiu.
-
-The MIT license grants rights in the work, not in the names. You may reuse, adapt and
-redistribute the content freely, but a derived product should not be presented as
-ExpertMind itself or as an official edition of it.
 
 ## Knowledge sharing
 
