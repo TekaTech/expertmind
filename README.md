@@ -77,9 +77,8 @@ matter.
 | [Louvre pyramid](examples/louvre-pyramid.md) | Engineering | How does a crowded museum move more visitors through the same building? | Throughput set at the access points, and acceptability as a constraint |
 | [SpaceX engine clustering](examples/spacex-engine-clustering.md) | Engineering, finance at the boundary | How do you scale thrust when the chamber size is capped? | Scaling by count, with integration complexity as the stated price |
 
-These are reference examples, not a catalogue. Each one shows the same seven stages doing
-their work on a question of a different shape - read them to see how the skill behaves, not
-to find your industry in the list.
+These are reference examples: each one shows the seven stages working on a question of a
+different shape.
 
 ## Install
 
