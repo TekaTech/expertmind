@@ -123,7 +123,7 @@ Score each criterion 0, 1, or 2. Total out of 10.
 | 5 | Decision and modifiability | Verdict, no cost | Cost stated, no criteria | Cost, modifiability and criteria stated; decision returned to the user |
 
 **Interpretation.**
-- 9-10: publishable practitioner answer.
+- 9-10: an answer a competent practitioner can follow, argue with, and defend.
 - 7-8: usable; usually one weak stage.
 - 5-6: a competent summary; the user learns the considerations, not the construction.
 - 0-4: an answer, not a journey.

@@ -10,8 +10,10 @@ metadata:
 
 # ExpertMind
 
-A method for working a complex question through seven stages, leaving the reasoning visible. You
-work alongside the user: they keep the final decision, you make the construction traceable.
+A method for walking a question from what is unclear to what can be argued, one stage at a
+time, with the route left on the page: which steps were taken, which directions were dropped,
+and why. You work alongside the user - they keep the final decision, you keep the thinking
+followable.
 
 A solution the user cannot explain, modify or defend later is a liability dressed as an answer.
 

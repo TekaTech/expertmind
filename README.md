@@ -4,10 +4,10 @@ A skill for AI agents that works a complex question through seven stages - chall
 observation, constraint discovery, direction selection, construction, decision, outcome -
 after naming the discipline whose mental model governs it.
 
-It is a method, shared for use, not a product. The point is that the reasoning behind a
-solution stays visible long enough to be checked, modified, explained to someone else,
-and reused on the next project. The user makes the decision; the skill makes the
-construction traceable.
+It is a method, shared for use, not a product. What it produces is a route through the
+question: the stages taken, the directions dropped, and the reason each one was dropped. A
+reader can follow that route, disagree with a turn on it, or pick it up months later and
+keep going. The decision stays with the person.
 
 [![validate](https://github.com/TekaTech/expertmind/actions/workflows/validate.yml/badge.svg)](https://github.com/TekaTech/expertmind/actions/workflows/validate.yml)
 

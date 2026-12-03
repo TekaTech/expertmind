@@ -2,7 +2,7 @@
 
 A discipline is a mental model plus an evidence standard. Naming one decides what
 counts as a good answer *before* any answer is attempted. It is the difference between
-"here are some considerations" and "here is what this field would accept as proof."
+"here are some considerations" and "here is what this field would accept as evidence."
 
 Use this file to pick the lens. Stages are in
 [design-journey.md](design-journey.md); scoring is in
