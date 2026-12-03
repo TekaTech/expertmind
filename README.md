@@ -69,6 +69,18 @@ Full version: [examples/robotics-gripper.md](examples/robotics-gripper.md). Othe
 answers are in [examples/](examples/); they demonstrate the handling, not the subject
 matter.
 
+## The examples
+
+| Example | Lens | Question it starts from | What it demonstrates |
+|---|---|---|---|
+| [Robotics gripper](examples/robotics-gripper.md) | Engineering | How many fingers should a fruit-serving robot have? | A wrong premise; the count is an output of the handling design |
+| [Louvre pyramid](examples/louvre-pyramid.md) | Engineering | How does a crowded museum move more visitors through the same building? | Throughput set at the access points, and acceptability as a constraint |
+| [SpaceX engine clustering](examples/spacex-engine-clustering.md) | Engineering, finance at the boundary | How do you scale thrust when the chamber size is capped? | Scaling by count, with integration complexity as the stated price |
+
+All three currently use the engineering lens, which is why they read similarly. The other
+six lenses have no worked example yet; they are the first item on
+[ROADMAP.md](ROADMAP.md).
+
 ## Install
 
 The skill is a folder containing `SKILL.md` at its root. Name the folder `expertmind` so
